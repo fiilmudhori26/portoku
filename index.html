@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <!-- Preconnect & Load Fonts parallel to HTML render for Lighthouse score speedup -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+    
+    <!-- Primary SEO Metadata -->
+    <title>Barr | Portfolio - Mahasiswa, Santri & Web Developer</title>
+    <meta name="description" content="Official premium portfolio of Barr. Highlighting my journey as a computer science student (Mahasiswa), Islamic boarding school student (Santri), and aspiring web developer." />
+    <meta name="keywords" content="Barr, Web Developer, Portfolio, Santri Developer, Mahasiswa, React Developer, Tailwind CSS" />
+    <meta name="author" content="Barr" />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Barr | Portfolio - Mahasiswa, Santri & Web Developer" />
+    <meta property="og:description" content="Discover Barr's premium developer portfolio bridging technical coding standards with character, values, and discipline." />
+    <meta property="og:image" content="/og-image.jpg" />
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:title" content="Barr | Portfolio - Mahasiswa, Santri & Web Developer" />
+    <meta property="twitter:description" content="Discover Barr's premium developer portfolio bridging technical coding standards with character, values, and discipline." />
+    <meta property="twitter:image" content="/og-image.jpg" />
+
+    <!-- Structured Data JSON-LD for Google Search Rich Snippets -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "ProfilePage",
+        "mainEntity": {
+          "@type": "Person",
+          "name": "Barr",
+          "description": "Student (Mahasiswa), Boarding School Student (Santri), and Aspiring Web Developer. Bridging technical coding standards with character, values, and discipline.",
+          "image": "https://barr.example.com/og-image.jpg",
+          "url": "https://barr.example.com",
+          "jobTitle": ["Mahasiswa", "Santri", "Web Developer", "Content Creator"],
+          "knowsAbout": ["React.js", "JavaScript", "Tailwind CSS", "Web Development", "Node.js", "Express", "PostgreSQL", "Informatics"],
+          "sameAs": [
+            "https://github.com",
+            "https://linkedin.com",
+            "https://instagram.com"
+          ]
+        }
+      }
+    </script>
+
+    <!-- Theme Prevention Script: Avoid light-flash on reload -->
+    <script>
+      (function() {
+        try {
+          const theme = localStorage.getItem('theme');
+          const systemDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+          if (theme === 'dark' || (!theme && systemDark)) {
+            document.documentElement.classList.add('dark');
+          } else {
+            document.documentElement.classList.remove('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-brand-bg text-brand-text">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
